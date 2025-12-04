@@ -1,0 +1,5 @@
+{
+  "name": "DesignStudio GenAI",
+  "description": "A powerful web-based graphic design tool featuring drag-and-drop editing, image uploading, and AI-powered asset generation using Google Gemini.",
+  "requestFramePermissions": []
+}
